@@ -1,4 +1,4 @@
-# CrystalDiskInfo 9.9.5 Download for Windows 11 (x64)
+# CrystalDiskInfo 9.9.5 Download for Windows (x64)
 
 ![version](https://img.shields.io/badge/version-9.9.5-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![installer](https://img.shields.io/badge/installer-6.2_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
