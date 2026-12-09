@@ -20,7 +20,7 @@ CrystalDiskInfo reads S.M.A.R.T. data from hard drives and SSDs and shows drive 
 | **Size** | 6.2 MB |
 | **SHA-256** | published in the release assets (`SHA256SUMS.txt`) |
 
-## What it does
+## Key Features
 
 The program queries the drive controller for S.M.A.R.T. attributes and turns them into a status line: Good, Caution or Bad. Each drive gets a card with temperature, health percentage, interface, firmware and the raw attribute table.
 
